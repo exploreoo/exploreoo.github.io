@@ -101,7 +101,7 @@ export default hopeTheme({
       displayFooter: true,
 
       blog: {
-        description: "一个程序开发者",
+        description: "someone",
         intro: "/intro.html",
       },
 
