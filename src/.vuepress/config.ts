@@ -38,7 +38,7 @@ export default defineUserConfig({
     docsearchPlugin({
       appId: process.env.VUE_APP_ALGOLIA_APP_ID,
       apiKey: process.env.VUE_APP_ALGOLIA_API_KEY,
-      indexName: process.env.VUE_APP_ALGOLIA_INDEX_NAME,
+      indices: [process.env.VUE_APP_ALGOLIA_INDEX_NAME as string],
     }),
     commentPlugin({
       provider: "Giscus",
